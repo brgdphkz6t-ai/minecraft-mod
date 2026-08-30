@@ -1,0 +1,8 @@
+{
+  "format_version": "1.20.0",
+  "minecraft:worldgen_rules": {
+    "structure_sets": [
+      "crossmod:cobblestone_cross_set"
+    ]
+  }
+}

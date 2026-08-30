@@ -1,0 +1,38 @@
+```
+# Build artifacts
+build/
+dist/
+*.jar
+*.zip
+*.mcpack
+
+# Dependencies
+.gradle/
+node_modules/
+lib/
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+*.out
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python cache (if any Python scripts are used in build process)
+__pycache__/
+*.pyc
+*.pyo
+```

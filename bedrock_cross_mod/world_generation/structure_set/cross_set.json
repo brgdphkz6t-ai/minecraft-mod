@@ -1,0 +1,17 @@
+{
+  "format_version": "1.20.0",
+  "minecraft:structure_set": {
+    "structures": [
+      {
+        "structure_id": "crossmod:cobblestone_cross",
+        "weight": 1
+      }
+    ],
+    "placement": {
+      "type": "minecraft:random_spread",
+      "salt": 1234567890,
+      "spacing": 32,
+      "separation": 16
+    }
+  }
+}
