@@ -1,38 +1,52 @@
 ```
-# Build artifacts
-build/
-dist/
-*.jar
-*.zip
-*.mcpack
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.class
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Dependencies
-.gradle/
+.venv/
+venv/
 node_modules/
-lib/
+.mypy_cache/
+.pytest_cache/
+.julia/
+zig*/
+target/
+.gradle/
 
-# IDE files
-.vscode/
-.idea/
-*.iml
-*.ipr
-*.iws
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Logs
-*.log
-*.out
+# Editors
+.vscode/
+.idea/
 
-# OS files
+# OS specific
 .DS_Store
 Thumbs.db
 
-# Python cache (if any Python scripts are used in build process)
-__pycache__/
-*.pyc
-*.pyo
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Build systems
+dist/
+build/
 ```
