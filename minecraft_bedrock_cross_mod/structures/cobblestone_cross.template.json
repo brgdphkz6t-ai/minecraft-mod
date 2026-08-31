@@ -1,0 +1,7 @@
+{
+  "format_version": "1.17.0",
+  "minecraft:structure_template": {
+    "structure_id": "cobblestone_cross_memorial",
+    "template_path": "structures/cobblestone_cross.json"
+  }
+}
