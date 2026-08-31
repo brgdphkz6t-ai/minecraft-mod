@@ -1,0 +1,47 @@
+{
+  "format_version": "1.17.0",
+  "minecraft:structure": {
+    "structureId": "cobblestone_cross_memorial",
+    "structureName": "Cobblestone Cross Memorial",
+    "author": "Mod Creator",
+    "description": "A cobblestone cross with a memorial sign",
+    "version": [1, 0, 0],
+    "width": 5,
+    "height": 4,
+    "depth": 5,
+    "palette": {
+      "default": {
+        "block_states": [
+          {
+            "name": "minecraft:cobblestone",
+            "states": {}
+          },
+          {
+            "name": "minecraft:oak_sign",
+            "states": {
+              "facing_direction": 0,
+              "ground_sign_direction": 0
+            }
+          }
+        ]
+      }
+    },
+    "blocks": [
+      {"name": "minecraft:cobblestone", "states": {}, "pos": [2, 0, 2]},
+      {"name": "minecraft:cobblestone", "states": {}, "pos": [2, 1, 2]},
+      {"name": "minecraft:cobblestone", "states": {}, "pos": [2, 2, 2]},
+      {"name": "minecraft:cobblestone", "states": {}, "pos": [2, 3, 2]},
+      {"name": "minecraft:cobblestone", "states": {}, "pos": [0, 2, 2]},
+      {"name": "minecraft:cobblestone", "states": {}, "pos": [1, 2, 2]},
+      {"name": "minecraft:cobblestone", "states": {}, "pos": [3, 2, 2]},
+      {"name": "minecraft:cobblestone", "states": {}, "pos": [4, 2, 2]},
+      {"name": "minecraft:cobblestone", "states": {}, "pos": [2, 2, 0]},
+      {"name": "minecraft:cobblestone", "states": {}, "pos": [2, 2, 1]},
+      {"name": "minecraft:cobblestone", "states": {}, "pos": [2, 2, 3]},
+      {"name": "minecraft:cobblestone", "states": {}, "pos": [2, 2, 4]},
+      {"name": "minecraft:oak_sign", "states": {"facing_direction": 0}, "pos": [2, 3, 2]}
+    ],
+    "entities": [],
+    "structure_world_origin": [0, 0, 0]
+  }
+}
